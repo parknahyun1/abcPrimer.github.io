@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js" integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/ui/1.12.1/jquery-ui.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery-zoom/1.7.21/jquery.zoom.min.js"></script>
+</head>
+<body>
+    <div id="list">
+        <ul>
+            <!-- 26개의 메뉴 (A~Z) -->
+            <li><input type="checkbox" class="list-item" id="itemA"> <label for="itemA">a</label></li>
+            <li><input type="checkbox" class="list-item" id="itemB"> <label for="itemB">button</label></li>
+            <li><input type="checkbox" class="list-item" id="itemC"> <label for="itemC">click</label></li>
+            <li><input type="checkbox" class="list-item" id="itemD"> <label for="itemD">draggable</label></li>
+            <li><input type="checkbox" class="list-item" id="itemE"> <label for="itemE">emphasis</label></li>
+            <li><input type="checkbox" class="list-item" id="itemF"> <label for="itemF">form</label></li>
+            <li><input type="checkbox" class="list-item" id="itemG"> <label for="itemG">grid</label></li>
+            <li><input type="checkbox" class="list-item" id="itemH"> <label for="itemH">hide</label></li>
+            <li><input type="checkbox" class="list-item" id="itemI"> <label for="itemI">input</label></li>
+            <li><input type="checkbox" class="list-item" id="itemJ"> <label for="itemJ">justify-content</label></li>
+            <li><input type="checkbox" class="list-item" id="itemK"> <label for="itemK">keypress</label></li>
+            <li><input type="checkbox" class="list-item" id="itemL"> <label for="itemL">li</label></li>
+            <li><input type="checkbox" class="list-item" id="itemM"> <label for="itemM">mark</label></li>
+            <li><input type="checkbox" class="list-item" id="itemN"> <label for="itemN">now</label></li>
+            <li><input type="checkbox" class="list-item" id="itemO"> <label for="itemO">opacity</label></li>
+            <li><input type="checkbox" class="list-item" id="itemP"> <label for="itemP">progress</label></li>
+            <li><input type="checkbox" class="list-item" id="itemQ"> <label for="itemQ">quotes</label></li>
+            <li><input type="checkbox" class="list-item" id="itemR"> <label for="itemR">rotate</label></li>
+            <li><input type="checkbox" class="list-item" id="itemS"> <label for="itemS">slide up</label></li>
+            <li><input type="checkbox" class="list-item" id="itemT"> <label for="itemT">transform</label></li>
+            <li><input type="checkbox" class="list-item" id="itemU"> <label for="itemU">u</label></li>
+            <li><input type="checkbox" class="list-item" id="itemV"> <label for="itemV">visibility</label></li>
+            <li><input type="checkbox" class="list-item" id="itemW"> <label for="itemW">white-space</label></li>
+            <li><input type="checkbox" class="list-item" id="itemX"> <label for="itemX">overflow-x</label></li>
+            <li><input type="checkbox" class="list-item" id="itemY"> <label for="itemY">overflow-y</label></li>
+            <li><input type="checkbox" class="list-item" id="itemZ"> <label for="itemZ">zoom</label></li>
+        </ul>
+    </div>
+
+    <!-- 랜덤 위치에 나타날 요소들 -->
+    <div class="random-elements"></div>
+
+    <!-- 엔딩 크레딧 요소 -->
+    <div class="end-credit" id="endCredit"></div>
+    
+
+    <script src="script.js"></script>
+</body>
+</html>
